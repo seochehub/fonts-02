@@ -13,5 +13,5 @@ OFL 서체입니다. 라이선스 전문은 같은 폴더의 OFL.txt 에 있습�
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '능소화'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/grandiflora-one/GrandifloraOne-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '능소화'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/grandiflora-one/GrandifloraOne-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 ```

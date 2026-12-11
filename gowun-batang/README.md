@@ -13,6 +13,6 @@ OFL 서체입니다. 라이선스 전문은 같은 폴더의 OFL.txt 에 있습�
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '고운바탕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gowun-batang/GowunBatang-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: '고운바탕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gowun-batang/GowunBatang-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '고운바탕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gowun-batang/GowunBatang-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '고운바탕'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gowun-batang/GowunBatang-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
 ```

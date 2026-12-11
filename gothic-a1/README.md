@@ -13,13 +13,13 @@ OFL 서체입니다. 라이선스 전문은 같은 폴더의 OFL.txt 에 있습�
 ## 웹폰트로 쓰기
 
 ```css
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Thin.woff2') format('woff2'); font-weight: 250; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-ExtraLight.woff2') format('woff2'); font-weight: 275; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
-@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@1.1.0/gothic-a1/GothicA1-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Thin.woff2') format('woff2'); font-weight: 250; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-ExtraLight.woff2') format('woff2'); font-weight: 275; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-ExtraBold.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: '고딕 A1'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/gothic-a1/GothicA1-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
 ```

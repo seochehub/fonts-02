@@ -1,0 +1,17 @@
+# 학교안심 자연 (Hakgyoansim Jayeon)
+
+- 제작처: 한국교육학술정보원
+- 라이선스: SIL OFL(오픈폰트 라이선스)
+- 라이선스 원문: https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000003
+- 공식 배포처: https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202508260000000000003
+- 사용 범위와 근거(원문 인용·확인 날짜): 서체허브(seochehub)에서 이 서체 이름으로 찾아 주세요.
+
+이 폴더의 파일은 공식 배포처의 원본 글꼴을 글자 수를 줄이지 않고 WOFF2 로 압축만 한 것입니다.
+
+OFL 서체입니다. 라이선스 전문은 같은 폴더의 OFL.txt 에 있습니다. 글꼴 파일만 따로 파는 것은 허용되지 않습니다.
+
+## 웹폰트로 쓰기
+
+```css
+@font-face { font-family: '학교안심 자연'; src: url('https://cdn.jsdelivr.net/gh/seochehub/fonts-02@2.0.0/hakgyoansim-jayeon/HakgyoansimJayeonR.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+```
